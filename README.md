@@ -15,6 +15,7 @@
  
 ### Featured Projects
  
+- **[Provenance](https://github.com/garrettvernon115/provenance)** — AI question-answering system over SEC filings with cited sources (FastAPI + PyTorch)
 - **[HomeLink](https://github.com/garrettvernon115/HomeLink)** — Full-stack marketplace platform
 - **[Luex](https://github.com/garrettvernon115/Leux)** — Cross-platform financial tracking app
 - **[Cheevo](https://github.com/garrettvernon115/Cheevo)** — Personal Xbox achievement tracker (FastAPI + Next.js)
