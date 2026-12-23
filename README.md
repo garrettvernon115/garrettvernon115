@@ -5,7 +5,7 @@
 ## Currently
 🎓 **Computer Science Graduate**
  
-🧠 **Incoming Georgia Tech OMSCS (AI Specialization) - 100% Online**
+🧠 **Georgia Tech OMSCS Student (AI Specialization) - 100% Online**
  
 💼 **Seeking Software Engineering Internship & New Grad Opportunities**
  
