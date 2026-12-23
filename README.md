@@ -26,7 +26,9 @@
  
 **Languages:** Java, C#, TypeScript, JavaScript, Python, SQL
  
-**Frameworks:** Spring Boot, .NET MAUI, Angular, Next.js, React, FastAPI, Tailwind CSS
+**Frameworks:** Spring Boot, Spring Security, .NET MAUI, Angular, Next.js, React, FastAPI, Tailwind CSS
+ 
+**AI / ML:** PyTorch, ONNX, RAG, semantic search (pgvector), re-ranking, LLM evaluation
  
 **Cloud & Infra:** AWS, Firebase, MySQL, PostgreSQL, Redis, Docker, Railway, GitHub Actions, GitHub Pages
  
